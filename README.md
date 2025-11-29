@@ -2,7 +2,7 @@
 
 ## Descrição do Desafio
 
-[**Cloque aqui**](https://github.com/gbmatheus/DesafioTarget/new/main?filename=README.md#desafio)
+[**Clique aqui**](https://github.com/gbmatheus/DesafioTarget/tree/main?tab=readme-ov-file#desafio)
 
 ## Primeiros Passos
 
